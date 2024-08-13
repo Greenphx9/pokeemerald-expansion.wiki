@@ -1,1 +1,1 @@
-Welcome to the pokeemerald-expansion wiki!
+Welcome to the Greenphx9's pokeemerald(-expansion) fork wiki!
