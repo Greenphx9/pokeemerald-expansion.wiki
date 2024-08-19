@@ -14,3 +14,23 @@ Below are some feature branches I have made for pokeemerald or ported to pokeeme
 **Credits:** 
 * Greenphx9: Most of code.
 * Voluptua: Sprite definitions, anims, and the PokeNav sprite is taken/based off [their start menu](https://github.com/Voluptua/pokeemerald/tree/start_menu_1).
+
+## Wallpaper Expansion
+
+![wallpaper1](https://i.imgur.com/l2wWfSJ.png) ![wallpaper2](https://i.imgur.com/rNNm0l4.png) ![wallpaper3](https://i.imgur.com/8zA42ig.png) 
+
+![wallpaper4](https://i.imgur.com/mU95Rew.png) ![wallpaper5](https://i.imgur.com/1v1lWs4.png) ![wallpaper6](https://i.imgur.com/wNncWHE.png)
+
+**Description:** Port of DPPT wallpapers to pokeemerald. The default Emerald ones that are in DPPT have been replaced, while the rest have been added. HGSS and BW wallpapers are planned, but not implemented yet.
+
+**NOTE:** This branch is based off `pret/pokeemerald`, not `rh-hideout/pokeemerald-expansion`. Keep this in mind while managing conflicts.
+
+
+**URL:** https://github.com/Greenphx9/pokeemerald-expansion/tree/wallpaper-expansion
+
+**Compare URL:** https://github.com/pret/pokeemerald/compare/master...Greenphx9:pokeemerald-expansion:wallpaper-expansion (this can be hard to find as by default it compares with the expansion.)
+
+**Credits:** 
+* Greenphx9: Code
+* Nintendo: Original wallpapers
+* Dragoon of TSR: Spriters-Resource member, [ripped the wallpapers.](https://www.spriters-resource.com/ds_dsi/pokemonplatinum/sheet/18504/)
