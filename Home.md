@@ -21,14 +21,14 @@ Below are some feature branches I have made for pokeemerald or ported to pokeeme
 
 ![wallpaper4](https://i.imgur.com/mU95Rew.png) ![wallpaper5](https://i.imgur.com/1v1lWs4.png) ![wallpaper6](https://i.imgur.com/wNncWHE.png)
 
-**Description:** Port of DPPT wallpapers to pokeemerald. The default Emerald ones that are in DPPT have been replaced, while the rest have been added. HGSS and BW wallpapers are planned, but not implemented yet.
+**Description:** Port of DPPT & HGSS wallpapers to pokeemerald. The default Emerald ones that are in DPPT have been replaced, while the rest have been added. BW/BW2 wallpapers are planned, but not implemented yet.
 
 **NOTE:** This branch is based off `pret/pokeemerald`, not `rh-hideout/pokeemerald-expansion`. Keep this in mind while managing conflicts.
 
 
-**URL:** https://github.com/Greenphx9/pokeemerald-expansion/tree/wallpaper-expansion
+**URL:** https://github.com/Greenphx9/pokeemerald-expansion/tree/wallpapers
 
-**Compare URL:** https://github.com/pret/pokeemerald/compare/master...Greenphx9:pokeemerald-expansion:wallpaper-expansion (this can be hard to find as by default it compares with the expansion.)
+**Compare URL:** https://github.com/pret/pokeemerald/compare/master...Greenphx9:pokeemerald-expansion:wallpapers (this can be hard to find as by default it compares with the expansion.)
 
 **Credits:** 
 * Greenphx9: Code
