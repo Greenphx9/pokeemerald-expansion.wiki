@@ -34,3 +34,14 @@ Below are some feature branches I have made for pokeemerald or ported to pokeeme
 * Greenphx9: Code
 * Nintendo: Original wallpapers
 * Dragoon of TSR: Spriters-Resource member, [ripped the wallpapers.](https://www.spriters-resource.com/ds_dsi/pokemonplatinum/sheet/18504/)
+
+## Nameboxes
+
+![mum namebox](https://i.imgur.com/P27sS06.png)
+
+**Description:** Super basic namebox branch for pokeemerald-expansion. Call `namebox` along with a string (and width, if you need) to show, and `hidenamebox` to hide.
+
+**URL:** https://github.com/Greenphx9/pokeemerald-expansion/tree/nameboxes
+
+**Credits:** 
+* Greenphx9: Code
